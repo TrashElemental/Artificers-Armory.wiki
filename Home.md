@@ -1,0 +1,58 @@
+# Artificer's Armory
+This mod introduces several new magical weapons and tools designed for mage or spellcaster playstyles while attempting to be somewhat vanilla friendly. This mod is also meant to be complimentary to the [Iron's Spells](https://iron.wiki/) mod, but can be used without it. Each weapon has its own unique playstyle and abilities, and is designed to be easy to pick up and understand, and rewarding to master, with a plethora unique enchantments that affect how they function.
+
+**This mod is currently incomplete, and considered to be in beta. The full version of this mod will have at least 10 unique weapons. Please feel free to leave feedback or suggestions in the issues page, on the comments of the CurseForge page, or in [my discord](https://discord.gg/ehTCanCgXa).**
+
+## Firebrand
+The Firebrand is a weaponized torch enchanted with a perpetual flame that can be used to cast fireballs or light up your surroundings. While held in either hand, it will shed light like a torch at your location, and can also be used to break certain blocks like cobwebs and ice very quickly. Melee attacks with this weapon will ignite enemies, but it shines the brightest as a ranged weapon. When used, the Firebrand will shoot a fireball that travels forward at a moderate speed until it collides with something, or fizzles out at a certain distance. Fireballs will deal damage and ignite enemies on contact, and can also destroy certain fire-sensitive blocks like ice, snow, powder snow, and cobwebs. Most firebrands use normal flames, and are naturally countered by water and entities that are immune to fire, however, certain tiers of firebrand (Copper, Gold, and Netherite,) use Soul Fire, allowing fireballs to persist through water and burn normally immune entities. Soul Fire firebrands will also inflict an effect called 'Soul Burn,' that causes fire-immune enemies to take damage over time, and increases burning damage for enemies that aren't fire-immune.
+
+The melee and ranged attack damage of this weapon, as well as the duration at which it will ignite enemies, scales with the tier.
+
+### Unique Enchantments
+* **Soul Blaze:** Causes firebrands that are not already Soul Fire to use Soul Fire, and for ones that are, increases the potency of the Soul Burn effect.
+* **Flamethrower:** Changes the function of the weapon so that it can no longer shoot fireballs, but can instead be channeled to continually blast a cone in front of you with flames, allowing you to target a wide area, at the cost of slightly reduced damage.
+* **Charge Blast:** Changes the function of the weapon so that it can still be used to shoot a fireball, but can also be held down to charge up a larger and more powerful blast, that can deal up to five times the damage of a basic fireball. Once a fireball reaches a certain level of charge, it will also create a small explosion around its impact, dealing area damage.
+* **Warming Light:** Changes the function of the weapon so that it can no longer shoot fireballs, but instead becomes a supportive item that can be channeled to continually heal the user and their nearby allies. The aura the weapon produces will also damage and ignite enemies, but at a greatly reduced amount.
+
+### Other Enchantments
+* **Power:** Increases projectile damage.
+* **Fire Aspect/Flame:** Increases the burn duration for targets, causes channeled effects to happen more frequently, and reduces charge time for Charge Blast.
+* **Multishot:** Creates an additional projectile.
+
+
+## Spirit Candle
+An occult candle made from melted and compacted rotten flesh and bone ash, allowing a necromancer to channel spirits and command undead servants. While completely ineffective as a melee weapon, the spirit candle will continually summon charmed undead servants while held in either hand. The item can also be  used on the ground to instantly summon a new servant. The magic binding the servants to you is fragile, and you must maintain your concentration by **holding the candle in either hand at all times to keep your servants out.** Your minions will also become inanimate once again if their master dies. By holding down the use key, you can channel the spirit candle to apply a supportive effect to your minions, slowly healing them and increasing their movement speed, attack damage, and damage resistance. By default, your minions will try to space out their aggression, attacking multiple enemies instead of all going after one if they can, and they will also proactively defend you if they detect a hostile mob. However, you can focus their attention on one enemy by crouch-using the spirit candle while looking at the desired target, causing all your minions to drop what they were doing and target that enemy.
+
+The type of undead servant, as well as any potential equipment, armor, weapons, or enchanted gear they can have is affected by the spirit candle's tier. Additionally, each spirit candle has a maximum number of undead servants you can have nearby at a given time. By holding a spirit candle in both hands, you can increase this number. Basic spirit candles can only summon unarmed zombies and skeletons, while higher tiers can summon Strays and Wither Skeletons. The health and damage of your servants is also affected by tier.
+
+### Unique Enchantments
+* **Grim Harvest:** When you or your minions slay an entity, you have a chance to summon a new undead servant if you were not already at your maximum number. If you were, this enchantment can briefly summon a skeletal priest that will heal and apply a short buff to your minions.
+* **Hex:** When you mark a target by crouch-using the item while looking at an entity, you will inflict it with a hex that reduces their attack damage, movement speed, and attack speed.
+* **Focus:** While you channel the spirit candle to empower your minions, you provide a substantially more powerful buff and heal, at the cost of a slow drain to your hunger.
+* **Lifedrain:** While you channel the spirit candle to empower your minions, you will also slowly damage nearby enemies, healing yourself with their stolen life energy.
+* **Phylactery:** While you have three or more minions active (or your maximum if it's lower than three,) you can avoid lethal damage by sacrificing all your minions. Doing so will put the item on cooldown for a good amount of time, and also consume a portion of its durability.
+
+### Other Enchantments
+* **Power:** Increases the damage of your undead servants.
+* **Protection:** Increases the health of your undead servants.
+* **Fortune:** Increases the likelihood of undead servants spawning with equipment or enchanted gear.
+* **Infinity:** Undead servants summoned passively (not by using the item on the ground) will not consume the spirit candle's durability.
+* **Efficiency:** Decreases the cooldown between when minions can be actively summoned by using the item on the ground.
+
+
+## Chime
+An enchanted bell that allows you to summon a Familiar that takes the form of a golden allay, which can assist you in a variety of ways both in and out of combat. Using the item while you do not have an active familiar will summon one, and using it again while you already have a familiar will apply a heal and supportive effect to you and your nearby allies. Unlike the Spirit Candle, you do **not** need to continually hold this item to maintain your familiar. By crouch-using the item while looking at an enemy, you can direct your familiar to attack it. Alternatively, by crouch-using the item while looking at a dropped item, you can direct your familiar to retrieve it for you. By default, your familiar will collect nearby dropped items and offer them to you, but by interacting with them using a chime, you can instruct them to deposit items in nearby containers, or ignore them entirely. An active familiar can be dismissed by crouch-using a chime on them.
+
+The health, damage, amount of time the familiar will remain active, and effectiveness of the chime's supportive effect all scale with the tier of the chime. The tier of the chime also influences the abilities your familiar will have, with lower level familiars only able to do basic things like provide you with a minor heal, save you from a fall, or alert you to enemies, while the higher levels of familiar can point out hidden loot, and buff you and your allies in combat. A complete guide to the familiar can be found on its page.
+
+### Unique Enchantments
+The chime's unique enchantments revolve around assigning a specific role to the familiar you summon, impacting which abilities it can use and enabling it to use certain unique abilities.
+* **Bruiser:** Your familiar gains slightly increased health, and deals more damage with its attacks. It also gains access to more powerful damaging abilities in combat. However, it loses most of its non-offensive abilities.
+* **Healer:** Your familiar will no longer attack enemies or use harmful abilities on them, but it will provide superior support to you and your allies, helping to heal and empower you. Additionally, it can occasionally take damage on your behalf, shielding you at the cost of its own health.
+* **Protector:** Your familiar gains significantly increased health, as well as some armor, and will fulfill a tank role in combat, helping to keep you safe by diverting enemies' aggression to itself. Additionally, it can protect you from lethal damage by sacrificing itself, at the cost of disabling you from re-summoning your familiar for a long time. However, it loses most non-offensive abilities.
+* **Prankster:** Your familiar will no longer attack enemies directly, but it becomes specialized in causing mischief, providing more debilitating debuffs to them, hijacking enemies to attack each other, or stealing items from them. It does not lose supportive abilities, but they become a lower priority.
+
+### Other Enchantments
+* **Power:** Increases the damage of your familiar.
+* **Protection:** Increases the health of your familiar.
+* **Infinity:** Causes your familiar to last until it runs out of health or you purposefully dismiss it by crouch-using a chime on it.
