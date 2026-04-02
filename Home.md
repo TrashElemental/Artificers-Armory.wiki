@@ -20,6 +20,36 @@ The melee and ranged attack damage of this weapon, as well as the duration at wh
 * **Multishot:** Creates an additional projectile.
 
 
+## Blight
+A plague doctor's cane that has been hexed with the power of poison to allow you to exhale a cloud of noxious gas when you use it. The blight is a middling melee weapon, but when used, you will begin channeling the weapon for up to four seconds. After one second, you will begin to blast a cone in front of you with plagued breath, causing enemies in that are to be afflicted with the Plague effect. The plague effect slows movement and attack speed, as well as weakening attack damage and causing a slow damage over time. Additionally, the blight is warded with an enchantment that reduces the duration of negative effects that you receive.
+
+The melee and area damage, as well as the level of plague inflicted and the negative effect reduction, scale with the weapon's tier.
+
+### Unique Enchantments
+* **Pestilence:** When you use the blight to inflict plague, you will also inflict Pestilence, an effect which causes plagued enemies to occasionally spawn Plague Rats that will seek out uninfected targets and spread the plague. Plague Rats also have a 50% chance of inflicting Pestilence as well, which can lead to outbreaks and increase the uptime of plague on your enemies. You will also occasionally create Plague Rats while channeling the blight.
+* **Delirium:** When you use the blight to inflict plague, you will also inflict Delirium, an effect which causes plagued enemies to become confused. For non-player entities, they will frequently forget their attack target, and start targeting a new entity, causing infighting among your enemies. For players, Delirium will cause uncontrollable movement occasionally and inflict Nausea.
+* **Ashes, Ashes:** ...We all fall down. When you use the blight to inflict plague, you will also inflict Black Death, an effect which increases the damage over time that enemies take, and also causes them to release a cloud of infection when they die, which can damage other enemies. If the damage from a death cloud kills another entity, it will also create a death cloud, potentially leading to huge chain reactions.
+
+### Other Enchantments
+* **Power:** Increases the level of Plague applied.
+* **Sharpness:** Increases melee damage as normal.
+
+## Censer
+A blessed flail with a censer as its head, which disperses clouds of incense when swung. The censer is a weapon that falls between swords and axes in terms of melee damage. When used, it will create a slow moving projectile that continually applies an effect to entities within a short distance. By default, this effect is 'Blessing', a minor all stats up. However, by using the Censer with a potion in your offhand, you can change the effect that the clouds of incense apply. When the incense contains a beneficial effect, it will only affect you and your allies. When it contains a harmful effect, it will ignore you and your allies. A milk bucket can be used in your offhand to reset the effect to Blessing. For instant health and instant damage, they will be converted in the censer to regeneration and wither. Other instant effects will be rejected.
+
+The melee damage, incense cloud duration, and the amplifier and duration of the contained effect all scale with the weapon's tier. When a potion is used to change the effect, the amplifier and duration are **not** inherited. For instance, using a potion of regeneration II would have the same effect on the censer as using a potion of regeneration I.
+
+### Unique Enchantments
+* **Transmutation:** Your incense clouds with positive effects will apply their corresponding negative effects to enemies, and your incense clouds that apply negative effects will apply their corresponding positive effects to allies. Converted effects will have only half their duration and amplifier.
+* **Purifying:** Your incense clouds become blessed, slowly healing you and your allies while nearby, and slowly damaging enemies.
+* **Dispersal:** Your incense clouds last longer and affect a wider area.
+
+### Other Enchantments
+* **Sharpness:** Increases melee damage as normal.
+* **Power:** Increases the duration of effects applied by incense clouds.
+
+
+
 ## Spirit Candle
 An occult candle made from melted and compacted rotten flesh and bone ash, allowing a necromancer to channel spirits and command undead servants. While completely ineffective as a melee weapon, the spirit candle will continually summon charmed undead servants while held in either hand. The item can also be  used on the ground to instantly summon a new servant. The magic binding the servants to you is fragile, and you must maintain your concentration by **holding the candle in either hand at all times to keep your servants out.** Your minions will also become inanimate once again if their master dies. By holding down the use key, you can channel the spirit candle to apply a supportive effect to your minions, slowly healing them and increasing their movement speed, attack damage, and damage resistance. By default, your minions will try to space out their aggression, attacking multiple enemies instead of all going after one if they can, and they will also proactively defend you if they detect a hostile mob. However, you can focus their attention on one enemy by crouch-using the spirit candle while looking at the desired target, causing all your minions to drop what they were doing and target that enemy.
 
@@ -67,6 +97,8 @@ Weapons from this mod will increase attributes from Iron's Spells while held in 
 * Firebrand - Fire Spell Power
 * Spirit Candle - Blood Spell Power 
 * Chime - Evocation Spell Power
+* Censer - Holy Spell Power
+* Blight - Nature Spell Power
 
 # Config
 The following features of this mod are configurable:
@@ -75,5 +107,6 @@ The following features of this mod are configurable:
 * Whether items from this mod will have additional tooltips when certain enchantments are applied, providing an in-game explanation of how they function.
 * Whether the familiar entity summoned by Chimes can interact with dropped items outside of its manual item-fetching ability.
 * Whether certain effects from this mod that apply 'to nearby allies' will include other players. These effects will automatically try to avoid players that the triggering player is currently in combat with, setting this config to false will simply disable the effects from applying to other players at all.
+* Whether enchantments from this mod can be found on enchanted books or in villager trades.
 * Whether items from this mod should boost attributes from Iron's Spells and Spellbooks while held in either hand.
 * If the above is true, how much of a boost the items should provide. This value is 20% by default.
