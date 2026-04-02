@@ -1,5 +1,5 @@
 # Artificer's Armory
-This mod introduces several new magical weapons and tools designed for mage or spellcaster playstyles while attempting to be somewhat vanilla friendly. This mod is also meant to be complimentary to the [Iron's Spells](https://iron.wiki/) mod, but can be used without it. Each weapon has its own unique playstyle and abilities, and is designed to be easy to pick up and understand, and rewarding to master, with a plethora unique enchantments that affect how they function.
+This mod introduces several new magical weapons and tools designed for mage or spellcaster playstyles while attempting to be somewhat vanilla friendly. This mod is also meant to be complimentary to the [Iron's Spells](https://iron.wiki/) and [Better Combat](https://www.curseforge.com/minecraft/mc-mods/better-combat-by-daedelus) mods, but can be used without them. Each weapon has its own unique playstyle and abilities, and is designed to be easy to pick up and understand, and rewarding to master, with a plethora unique enchantments that affect how they function.
 
 **This mod is currently incomplete, and considered to be in beta. The full version of this mod will have at least 10 unique weapons. Please feel free to leave feedback or suggestions in the issues page, on the comments of the CurseForge page, or in [my discord](https://discord.gg/ehTCanCgXa).**
 
@@ -91,6 +91,13 @@ The chime's unique enchantments revolve around assigning a specific role to the 
 
 
 # Compatibility
+### Better Combat
+Certain weapons from this mod have movesets from the Better Combat mod assigned to them. This includes:
+
+* Firebrand - Wand
+* Blight - Rapier
+* Censer - Mace
+
 ### Iron's Spells And Spellbooks
 Weapons from this mod will increase attributes from Iron's Spells while held in either hand, generally boosting the power of a certain spell school. This feature and the exact boost it provides is configurable.
 
