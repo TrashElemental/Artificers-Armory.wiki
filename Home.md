@@ -1,9 +1,12 @@
 # Artificer's Armory
-This mod introduces several new magical weapons and tools designed for mage or spellcaster playstyles while attempting to be somewhat vanilla friendly. This mod is also meant to be complimentary to the [Iron's Spells](https://iron.wiki/) and [Better Combat](https://www.curseforge.com/minecraft/mc-mods/better-combat-by-daedelus) mods, but can be used without them. Each weapon has its own unique playstyle and abilities, and is designed to be easy to pick up and understand, and rewarding to master, with a plethora unique enchantments that affect how they function.
+This mod introduces several new magical weapons and tools designed for mage or spellcaster playstyles while attempting to be somewhat vanilla friendly. This mod is also meant to be complimentary to the [Iron's Spells](https://iron.wiki/) and [Better Combat](https://www.curseforge.com/minecraft/mc-mods/better-combat-by-daedelus) mods, but can be used without them. Each weapon has its own unique playstyle and abilities, and is designed to be easy to pick up and understand, and rewarding to master, with a plethora of unique enchantments that affect how they function.
 
 **This mod is currently incomplete, and considered to be in beta. The full version of this mod will have at least 10 unique weapons. Please feel free to leave feedback or suggestions in the issues page, on the comments of the CurseForge page, or in [my discord](https://discord.gg/ehTCanCgXa).**
 
 ## Firebrand
+
+![The recipe pattern for the firebrand.](https://cdn.modrinth.com/data/cached_images/599fdcc0104ffe35f0398a1b5d961d6dd3240877.png)
+
 The Firebrand is a weaponized torch enchanted with a perpetual flame that can be used to cast fireballs or light up your surroundings. While held in either hand, it will shed light like a torch at your location, and can also be used to break certain blocks like cobwebs and ice very quickly. Melee attacks with this weapon will ignite enemies, but it shines the brightest as a ranged weapon. When used, the Firebrand will shoot a fireball that travels forward at a moderate speed until it collides with something, or fizzles out at a certain distance. Fireballs will deal damage and ignite enemies on contact, and can also destroy certain fire-sensitive blocks like ice, snow, powder snow, and cobwebs. Most firebrands use normal flames, and are naturally countered by water and entities that are immune to fire, however, certain tiers of firebrand (Copper, Gold, and Netherite,) use Soul Fire, allowing fireballs to persist through water and burn normally immune entities. Soul Fire firebrands will also inflict an effect called 'Soul Burn,' that causes fire-immune enemies to take damage over time, and increases burning damage for enemies that aren't fire-immune. While crouching, you can also use a firebrand in the same way as a flint and steel.
 
 The melee and ranged attack damage of this weapon, as well as the duration at which it will ignite enemies, scales with the tier.
@@ -21,6 +24,9 @@ The melee and ranged attack damage of this weapon, as well as the duration at wh
 
 
 ## Blight
+
+![The recipe pattern for the blight.](https://cdn.modrinth.com/data/cached_images/b3332f632ba2309a3ea99af71e3c3aedb4393439.png)
+
 A plague doctor's cane that has been hexed with the power of poison to allow you to exhale a cloud of noxious gas when you use it. The blight is a middling melee weapon, but when used, you will begin channeling the weapon for up to four seconds. After one second, you will begin to blast a cone in front of you with plagued breath, causing enemies in that are to be afflicted with the Plague effect. The plague effect slows movement and attack speed, as well as weakening attack damage and causing a slow damage over time. Additionally, the blight is warded with an enchantment that reduces the duration of negative effects that you receive.
 
 The melee and area damage, as well as the level of plague inflicted and the negative effect reduction, scale with the weapon's tier.
@@ -35,6 +41,9 @@ The melee and area damage, as well as the level of plague inflicted and the nega
 * **Sharpness:** Increases melee damage as normal.
 
 ## Censer
+
+![The recipe pattern for the censer.](https://cdn.modrinth.com/data/cached_images/c3a3467207972c662ef5fdea6e5acbdd3f729bf5.png)
+
 A blessed flail with a censer as its head, which disperses clouds of incense when swung. The censer is a weapon that falls between swords and axes in terms of melee damage. When used, it will create a slow moving projectile that continually applies an effect to entities within a short distance. By default, this effect is 'Blessing', a minor all stats up. However, by using the Censer with a potion in your offhand, you can change the effect that the clouds of incense apply. When the incense contains a beneficial effect, it will only affect you and your allies. When it contains a harmful effect, it will ignore you and your allies. A milk bucket can be used in your offhand to reset the effect to Blessing. For instant health and instant damage, they will be converted in the censer to regeneration and wither. Other instant effects will be rejected.
 
 The melee damage, incense cloud duration, and the amplifier and duration of the contained effect all scale with the weapon's tier. When a potion is used to change the effect, the amplifier and duration are **not** inherited. For instance, using a potion of regeneration II would have the same effect on the censer as using a potion of regeneration I.
@@ -51,6 +60,10 @@ The melee damage, incense cloud duration, and the amplifier and duration of the 
 
 
 ## Spirit Candle
+
+
+![The recipe pattern for the Spirit Candle.](https://cdn.modrinth.com/data/cached_images/d20ed75b9ebcf8c0db441f70782159d108972a09.png)
+
 An occult candle made from melted and compacted rotten flesh and bone ash, allowing a necromancer to channel spirits and command undead servants. While completely ineffective as a melee weapon, the spirit candle will continually summon charmed undead servants while held in either hand. The item can also be  used on the ground to instantly summon a new servant. The magic binding the servants to you is fragile, and you must maintain your concentration by **holding the candle in either hand at all times to keep your servants out.** Your minions will also become inanimate once again if their master dies. By holding down the use key, you can channel the spirit candle to apply a supportive effect to your minions, slowly healing them and increasing their movement speed, attack damage, and damage resistance. By default, your minions will try to space out their aggression, attacking multiple enemies instead of all going after one if they can, and they will also proactively defend you if they detect a hostile mob. However, you can focus their attention on one enemy by crouch-using the spirit candle while looking at the desired target, causing all your minions to drop what they were doing and target that enemy.
 
 The type of undead servant, as well as any potential equipment, armor, weapons, or enchanted gear they can have is affected by the spirit candle's tier. Additionally, each spirit candle has a maximum number of undead servants you can have nearby at a given time. By holding a spirit candle in both hands, you can increase this number. Basic spirit candles can only summon unarmed zombies and skeletons, while higher tiers can summon Strays and Wither Skeletons. The health and damage of your servants is also affected by tier.
@@ -71,7 +84,12 @@ The type of undead servant, as well as any potential equipment, armor, weapons, 
 
 
 ## Chime
+
+![The recipe pattern for the chime.](https://cdn.modrinth.com/data/cached_images/c7baf987b518766c47a9c03c82f912e03af3fa0f.png)
+
 An enchanted bell that allows you to summon a Familiar that takes the form of a golden allay, which can assist you in a variety of ways both in and out of combat. Using the item while you do not have an active familiar will summon one, and using it again while you already have a familiar will apply a heal and supportive effect to you and your nearby allies. Unlike the Spirit Candle, you do **not** need to continually hold this item to maintain your familiar. By crouch-using the item while looking at an enemy, you can direct your familiar to attack it. Alternatively, by crouch-using the item while looking at a dropped item, you can direct your familiar to retrieve it for you. By default, your familiar will collect nearby dropped items and offer them to you, but by interacting with them using a chime, you can instruct them to deposit items in nearby containers, or ignore them entirely. An active familiar can be dismissed by crouch-using a chime on them.
+
+While your familiar is active, a small icon of the familiar's face and a heart will appear to the right of your hotbar. The heart will indicate the familiar's health, and the face will indicate when the familiar is ready to use one of its 'triggered' abilities, such as catching you from a fall or putting you out when you are on fire.
 
 The health, damage, amount of time the familiar will remain active, and effectiveness of the chime's supportive effect all scale with the tier of the chime. The tier of the chime also influences the abilities your familiar will have, with lower level familiars only able to do basic things like provide you with a minor heal, save you from a fall, or alert you to enemies, while the higher levels of familiar can point out hidden loot, and buff you and your allies in combat. A complete guide to the familiar can be found on [this page](https://github.com/TrashElemental/Artificers-Armory/wiki/Familiar-Guide).
 
@@ -82,13 +100,22 @@ The chime's unique enchantments revolve around assigning a specific role to the 
 * **Protector:** Your familiar gains significantly increased health, as well as some armor, and will fulfill a tank role in combat, helping to keep you safe by diverting enemies' aggression to itself. Additionally, it can protect you from lethal damage by sacrificing itself, at the cost of disabling you from re-summoning your familiar for a long time. However, it loses most non-offensive abilities.
 * **Prankster:** Your familiar will no longer attack enemies directly, but it becomes specialized in causing mischief, providing more debilitating debuffs to them, hijacking enemies to attack each other, or stealing items from them. It does not lose supportive abilities, but they become a lower priority.
 
+![A lineup of the base familiar and its subclasses.](https://cdn.modrinth.com/data/cached_images/165e31e634a64b3148645ccf4eca56dcced6bfc3.png)
+
 ### Other Enchantments
 * **Power:** Increases the damage of your familiar.
 * **Protection:** Increases the health of your familiar.
 * **Infinity:** Causes your familiar to last until it runs out of health or you purposefully dismiss it by crouch-using a chime on it.
 
+### Special names.
+By giving the Chime used to summon a familiar certain names in an anvil, you can cause the familiar to take on a special appearance...
+* **Vex or Allay:** Causes the familiar to take on the appearance of a Vex or Allay.
+* **Gabby, Zaggy, or Cammy:** Causes the familiar to take on the appearance of the three angels from the [Angel Hare](https://www.youtube.com/playlist?list=PLDf4D84f4DIR_KAN3Sc7T76zbDtsbEV67) series.
+* **Spamton:** [Hyperlink Blocked].
+* **Mage:** Causes the familiar to take on the appearance of a fledgling Soul Mage from the [Companions!](https://www.curseforge.com/minecraft/mc-mods/companions-mod) mod.
+* **Scarecrow:** Causes the familiar to take on the appearance of the Scarecrow Allay from the [Tameable Beasts](https://www.curseforge.com/minecraft/mc-mods/tameable-beasts) mod.
 
-
+![Costumes your familiar can wear through special names given to the chime used to summon it.](https://cdn.modrinth.com/data/cached_images/6e3133b6892f76134397a40c5edf36d1f1aa23d9.png)
 
 # Compatibility
 ### Better Combat
