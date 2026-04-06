@@ -114,6 +114,11 @@ By giving the Chime used to summon a familiar certain names in an anvil, you can
 * **Spamton:** [Hyperlink Blocked].
 * **Mage:** Causes the familiar to take on the appearance of a fledgling Soul Mage from the [Companions!](https://www.curseforge.com/minecraft/mc-mods/companions-mod) mod.
 * **Scarecrow:** Causes the familiar to take on the appearance of the Scarecrow Allay from the [Tameable Beasts](https://www.curseforge.com/minecraft/mc-mods/tameable-beasts) mod.
+* **Buddy:** Causes your familiar to always use the default Golden Allay skin, even when it has a role enchantment.
+* **Garde:** Causes your familiar to always use the Protector skin, even when it has a different role enchantment or none at all.
+* **Buster:** Causes your familiar to always use the Bruiser skin, even when it has a different role enchantment or none at all.
+* **Angel:** Causes your familiar to always use the Healer skin, even when it has a different role enchantment or none at all.
+* **Imp:** Causes your familiar to always use the Prankster skin, even when it has a different role enchantment or none at all.
 
 ![Costumes your familiar can wear through special names given to the chime used to summon it.](https://cdn.modrinth.com/data/cached_images/6e3133b6892f76134397a40c5edf36d1f1aa23d9.png)
 
