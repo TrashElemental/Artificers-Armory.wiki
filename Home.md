@@ -112,8 +112,8 @@ By giving the Chime used to summon a familiar certain names in an anvil, you can
 * **Vex or Allay:** Causes the familiar to take on the appearance of a Vex or Allay.
 * **Gabby, Zaggy, or Cammy:** Causes the familiar to take on the appearance of the three angels from the [Angel Hare](https://www.youtube.com/playlist?list=PLDf4D84f4DIR_KAN3Sc7T76zbDtsbEV67) series.
 * **Spamton:** [Hyperlink Blocked].
-* **Mage:** Causes the familiar to take on the appearance of a fledgling Soul Mage from the [Companions!](https://www.curseforge.com/minecraft/mc-mods/companions-mod) mod.
-* **Scarecrow:** Causes the familiar to take on the appearance of the Scarecrow Allay from the [Tameable Beasts](https://www.curseforge.com/minecraft/mc-mods/tameable-beasts) mod.
+* **Mage:** Causes the familiar to take on the appearance of a fledgling Soul Mage from the [Companions!](https://www.curseforge.com/minecraft/mc-mods/companions-mod) mod by [xylonity](https://www.curseforge.com/members/xylonity/projects).
+* **Scarecrow:** Causes the familiar to take on the appearance of the Scarecrow Allay from the [Tameable Beasts](https://www.curseforge.com/minecraft/mc-mods/tameable-beasts) mod by [themodderg](https://www.curseforge.com/members/themodderg/projects).
 * **Buddy:** Causes your familiar to always use the default Golden Allay skin, even when it has a role enchantment.
 * **Garde:** Causes your familiar to always use the Protector skin, even when it has a different role enchantment or none at all.
 * **Buster:** Causes your familiar to always use the Bruiser skin, even when it has a different role enchantment or none at all.
