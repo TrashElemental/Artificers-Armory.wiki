@@ -1,4 +1,4 @@
-# Compatibility
+
 ### Better Combat
 Certain weapons from this mod have movesets from the Better Combat mod assigned to them. This includes:
 
