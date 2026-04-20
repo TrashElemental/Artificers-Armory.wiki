@@ -1,4 +1,3 @@
-# Config
 The following features of this mod are configurable:
 
 * Whether Firebrands and their projectiles will shed light similar to a torch.
