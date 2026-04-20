@@ -122,6 +122,15 @@ By giving the Chime used to summon a familiar certain names in an anvil, you can
 
 ![Costumes your familiar can wear through special names given to the chime used to summon it.](https://cdn.modrinth.com/data/cached_images/6e3133b6892f76134397a40c5edf36d1f1aa23d9.png)
 
+## Other Items
+Aside from the weapons added, you can also find a few new items.
+
+### Amethyst Candy
+A favorite treat of familiars, it can be crafted with sugar, sweet berries, an amethyst shard, and paper. When eaten, it will give you the Blessing effect for a short period. Alternatively, you can feed one to a familiar to give them a decent buff. If you find a lost familiar, consider giving an Amethyst Candy to it for a special reward.
+
+### Calling Card
+Occasionally obtained as a reward from Lost Familiars, this will summon a temporary familiar if you aren't already acquainted with one, or empower your current familiar if you are. It will also summon a few wisps to help you in combat.
+
 # Compatibility
 ### Better Combat
 Certain weapons from this mod have movesets from the Better Combat mod assigned to them. This includes:
