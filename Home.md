@@ -3,6 +3,26 @@ This mod introduces several new magical weapons and tools designed for mage or s
 
 **This mod is currently incomplete, and considered to be in beta. The full version of this mod will have at least 10 unique weapons. Please feel free to leave feedback or suggestions in the issues page, on the comments of the CurseForge page, or in [my discord](https://discord.gg/ehTCanCgXa).**
 
+## Sprig
+
+![The recipe pattern for the sprig.](https://cdn.modrinth.com/data/HwSC3CR4/images/1a28ec5f8c7ffb10ccf3277fc70a7a281a7ea40d.png)
+
+The Sprig is a druidic staff used to fire a beam of concentrated nature magic. This weapon excels at area control and shaping the battlefield, as well as unlocking new movement options for its wielder. By firing normally, you can grow a line of bushes along the ground that will slow and damage enemies. By crouching while you fire, you will create a Sprout that can be climbed to reach new heights. This weapon is also a stout shilellagh, capable of delivering a hearty whack. Enchant it further to unlock the full potential of nature, create goodberries that can be eaten to restore health and hunger, create a small army of mandrakes, or recover your energy in the sunlight. The Sprig's full potential can be unlocked by firing its beam at natural blocks like flowers, leaves, or logs.
+
+* By firing the sprig at leaves, you can cause it to create a volley of homing projectiles that will orbit you when idle and automatically chase down your foes.
+* By firing the sprig at thorny or dead plants, you can cause it to fire a volley of thorns in a circle.
+* By firing the sprig at a flower, you can cause it to emit a cloud of pollen that inflicts its suspicious stew effect.
+* By firing the sprig at a log, you can cause it to become animate and grasp at nearby enemies with roots.
+* By firing the sprig at water plants, you can cause it to create a damaging and dragging whirlpool.
+* By firing the sprig at fungi, you can cause it to confuse and damage nearby enemies.
+
+[Mandrakes](https://media.forgecdn.net/attachments/1652/823/mandrakes-png.png)
+
+### Unique Enchantments
+* **Photosynthesis:** An enchantment that causes the sprig to slowly refill your health and hunger while you are in the sunlight, at the cost of a slow durability drain. Other plant based abilities are also amplified in the sunlight in duration and damage.
+* **Nature's Gift:** When enemies die near bushes, the bushes will absorb their vital essence and flower with Goodberries, which can be walked through to eat for some health and a quick snack. Additionally, many of your plant based abilities will create Mandrakes, tiny minions that will stay with you for a time.
+* **Wrath Of Nature:** While you fire your beam, you will automatically create seeking leaf projectiles, and enemies you damage will create rings of thorns.
+
 ## Firebrand
 
 ![The recipe pattern for the firebrand.](https://cdn.modrinth.com/data/cached_images/599fdcc0104ffe35f0398a1b5d961d6dd3240877.png)
