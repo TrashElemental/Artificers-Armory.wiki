@@ -16,7 +16,7 @@ The Sprig is a druidic staff used to fire a beam of concentrated nature magic. T
 * By firing the sprig at water plants, you can cause it to create a damaging and dragging whirlpool.
 * By firing the sprig at fungi, you can cause it to confuse and damage nearby enemies.
 
-[Mandrakes](https://media.forgecdn.net/attachments/1652/823/mandrakes-png.png)
+![Mandrakes](https://media.forgecdn.net/attachments/1652/823/mandrakes-png.png)
 
 ### Unique Enchantments
 * **Photosynthesis:** An enchantment that causes the sprig to slowly refill your health and hunger while you are in the sunlight, at the cost of a slow durability drain. Other plant based abilities are also amplified in the sunlight in duration and damage.
