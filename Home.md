@@ -7,7 +7,7 @@ This mod introduces several new magical weapons and tools designed for mage or s
 
 ![The recipe pattern for the sprig.](https://cdn.modrinth.com/data/HwSC3CR4/images/1a28ec5f8c7ffb10ccf3277fc70a7a281a7ea40d.png)
 
-The Sprig is a druidic staff used to fire a beam of concentrated nature magic. This weapon excels at area control and shaping the battlefield, as well as unlocking new movement options for its wielder. By firing normally, you can grow a line of bushes along the ground that will slow and damage enemies. By crouching while you fire, you will create a Sprout that can be climbed to reach new heights. This weapon is also a stout shilellagh, capable of delivering a hearty whack. Enchant it further to unlock the full potential of nature, create goodberries that can be eaten to restore health and hunger, create a small army of mandrakes, or recover your energy in the sunlight. The Sprig's full potential can be unlocked by firing its beam at natural blocks like flowers, leaves, or logs. The color of your created foliage will also change depending on which (vanilla) dimension you're in!
+The Sprig is a druidic staff used to fire a beam of concentrated nature magic. This weapon excels at area control and shaping the battlefield, as well as unlocking new movement options for its wielder. By firing normally, you can grow a line of bushes along the ground that will slow and damage enemies. By crouching while you fire, you will create a Sprout that can be climbed to reach new heights. This weapon is also a stout shilellagh, capable of delivering a hearty whack. Enchant it further to unlock the full potential of nature, create goodberries that can be eaten to restore health and hunger, create a small army of mandrakes, or recover your energy in the sunlight. The Sprig's full potential can be unlocked by firing its beam at natural blocks like flowers, leaves, or logs. The color of your created foliage will also change depending on which (vanilla) dimension you're in! As a final note, the sprig can be used to bonemeal crops or turn blocks into their mossy counterparts.
 
 * By firing the sprig at leaves, you can cause it to create a volley of homing projectiles that will orbit you when idle and automatically chase down your foes.
 * By firing the sprig at thorny or dead plants, you can cause it to fire a volley of thorns in a circle.
@@ -15,8 +15,7 @@ The Sprig is a druidic staff used to fire a beam of concentrated nature magic. T
 * By firing the sprig at a log, you can cause it to become animate and grasp at nearby enemies with roots.
 * By firing the sprig at water plants, you can cause it to create a damaging and dragging whirlpool.
 * By firing the sprig at fungi, you can cause it to confuse and damage nearby enemies.
-
-![Mandrakes](https://media.forgecdn.net/attachments/1652/823/mandrakes-png.png)
+* By firing the sprig at wild or cultivated Mandrake plants, you can summon a few mandrakes that will fight for you.
 
 ### Unique Enchantments
 * **Photosynthesis:** An enchantment that causes the sprig to slowly refill your health and hunger while you are in the sunlight, at the cost of a slow durability drain. Other plant based abilities are also amplified in the sunlight in duration and damage.
