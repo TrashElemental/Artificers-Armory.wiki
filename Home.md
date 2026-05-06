@@ -150,6 +150,12 @@ A favorite treat of familiars, it can be crafted with sugar, sweet berries, an a
 ### Calling Card
 Occasionally obtained as a reward from Lost Familiars, this will summon a temporary familiar if you aren't already acquainted with one, or empower your current familiar if you are. It will also summon a few wisps to help you in combat.
 
+### Mandrake Root
+Wild mandrake plants can rarely be found in swamps and dark forest biomes. When harvested, these will scream and drop a mandrake root that can be planted to grow your own crop of mandrakes, or brewed as a substitute for nether wart in creating awkward potions, or crafted into a Root Salad. 
+
+### Root Salad
+A nutritious meal that will summon a crop of mandrakes to defend you for a short time. 
+
 # Compatibility
 ### Better Combat
 Certain weapons from this mod have movesets from the Better Combat mod assigned to them. This includes:
