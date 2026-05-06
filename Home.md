@@ -167,6 +167,9 @@ Weapons from this mod will increase attributes from Iron's Spells while held in 
 * Censer - Holy Spell Power
 * Blight - Nature Spell Power
 
+### Ars Nouveau
+Tools from this mod will increase either spell power, mana regen, or max mana from Ars Nouveau while held in either hand. 
+
 # Config
 The following features of this mod are configurable:
 
@@ -177,3 +180,5 @@ The following features of this mod are configurable:
 * Whether enchantments from this mod can be found on enchanted books or in villager trades.
 * Whether items from this mod should boost attributes from Iron's Spells and Spellbooks while held in either hand.
 * If the above is true, how much of a boost the items should provide. This value is 20% by default.
+* Whether necromancy minions should be rendered at half size. 
+* Whether chimes and certain enchantments for the censer should provide healing. 
