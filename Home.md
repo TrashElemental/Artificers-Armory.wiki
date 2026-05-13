@@ -22,6 +22,16 @@ The Sprig is a druidic staff used to fire a beam of concentrated nature magic. T
 * **Nature's Gift:** When enemies die near bushes, the bushes will absorb their vital essence and flower with Goodberries, which can be walked through to eat for some health and a quick snack. Additionally, many of your plant based abilities will create Mandrakes, tiny minions that will stay with you for a time.
 * **Wrath Of Nature:** While you fire your beam, you will automatically create seeking leaf projectiles, and enemies you damage will create rings of thorns.
 
+## Oculus 
+![The recipe pattern for qthe oculus.](https://cdn.modrinth.com/data/HwSC3CR4/images/fd7b25a2e2b23ecf71298ddbde2a87131a045821.png)
+
+The Oculus is a ponderous orb used to create volleys of magical homing projectiles. By channeling the item, you can create up to three magical projectiles that will orbit you until you release the oculus, at which point they will become able to chase down and deal substantial damage to enemies. By further enchanting the oculus, you can cause it to create black holes, control the projectiles with your mind, or create defensive fields.
+
+### Unique Enchantments
+* **Singularity:** This enchantment reworks the channeling ability to create one black hole projectile that grows larger as you continue to channel. This black hole can draw in enemies, and will not expire on dealing damage. It can also consume stray projectiles to grow in size and power.
+* **Telekinesis:** This enchantment removes the limit of three projectiles you can have at a time, by causing projectiles to instantly fly forward on creation. The projectiles will follow the direction you look, and try to home in on enemies you're looking at.
+* **Ring Of Protection:** This enchantment causes projectiles to no longer home in on enemies, but instead become defensive shields that will damage nearby enemies and protect you from attacks.
+
 ## Firebrand
 
 ![The recipe pattern for the firebrand.](https://cdn.modrinth.com/data/cached_images/599fdcc0104ffe35f0398a1b5d961d6dd3240877.png)
