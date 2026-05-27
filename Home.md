@@ -3,6 +3,17 @@ This mod introduces several new magical weapons and tools designed for mage or s
 
 **This mod is currently incomplete, and considered to be in beta. The full version of this mod will have at least 10 unique weapons. Please feel free to leave feedback or suggestions in the issues page, on the comments of the CurseForge page, or in [my discord](https://discord.gg/ehTCanCgXa).**
 
+## Wrench
+![The recipe pattern for the wrench.](https://cdn.modrinth.com/data/HwSC3CR4/images/1962c54cbf91dac92fc2d65754323751c497a592.png)
+
+An artificer's wrench that can be used as a melee weapon, or to construct sentries that will autonomously attack nearby enemies. By default, you can construct two types of sentries, a basic sentry that will shoot arrows at nearby enemies, and a hover sentry that will fly over your shoulder and attack when you attack. By interacting with a sentry using a wrench, you can 'overclock' the sentry, causing it to attack faster, but also shortening its lifespan. By enchanting the wrench, you can construct additional sentry types like area-denial electro coils, ridable mobile gears, or long range laser arrays. The type of sentry you create using the wrench can be cycled by shift-using the item. Wrenches below Iron tier will be crafted using gunpowder, while wrenches at or above iron tier will be crafted using redstone dust. Wrenches can also break blocks that use redstone very quickly, and can additionally be used on a Golem to repair it at the cost of some durability.
+
+### Unique Enchantments
+* **Electro Coil:** Allows the user to construct an electro coil that has a short range, but can shock any number of enemies it can reach at a slow rate.
+* **Redstone Laser Array:** Allows the user to construct a Redstone Laser Array that will lock onto the highest-health target with a long range, continuously damaging it with a redstone beam that ramps up in damage as it remains locked on to a single target.
+* **Mobile Gear:** Allows the user to construct a Mobile Gear that can be ridden, and will behave as a normal sentry when not. While riding, you can attack to cause the gear to fire an arrow.
+* **Super Overclock:** Changes the overclock function of this weapon to provide a much stronger boost to attack speed for overclocked sentries, at the cost of further reducing their lifespan.
+
 ## Sprig
 
 ![The recipe pattern for the sprig.](https://cdn.modrinth.com/data/HwSC3CR4/images/1a28ec5f8c7ffb10ccf3277fc70a7a281a7ea40d.png)
