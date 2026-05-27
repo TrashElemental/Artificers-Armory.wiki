@@ -188,6 +188,8 @@ Certain weapons from this mod have movesets from the Better Combat mod assigned 
 * Firebrand - Wand
 * Blight - Rapier
 * Censer - Mace
+* Sprig - Battlestaff
+* Wrench - Dagger
 
 ### Iron's Spells And Spellbooks
 Weapons from this mod will increase attributes from Iron's Spells while held in either hand, generally boosting the power of a certain spell school. This feature and the exact boost it provides is configurable.
@@ -197,6 +199,9 @@ Weapons from this mod will increase attributes from Iron's Spells while held in 
 * Chime - Evocation Spell Power
 * Censer - Holy Spell Power
 * Blight - Nature Spell Power
+* Sprig - Nature Spell Power
+* Oculus - Ender Spell Power
+* Wrench - Lightning Spell Power
 
 ### Ars Nouveau
 Tools from this mod will increase either spell power, mana regen, or max mana from Ars Nouveau while held in either hand. 
