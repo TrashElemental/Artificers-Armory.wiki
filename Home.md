@@ -14,7 +14,7 @@ An artificer's wrench that can be used as a melee weapon, or to construct sentri
 * **Mobile Gear:** Allows the user to construct a Mobile Gear that can be ridden, and will behave as a normal sentry when not. While riding, you can attack to cause the gear to fire an arrow.
 * **Super Overclock:** Changes the overclock function of this weapon to provide a much stronger boost to attack speed for overclocked sentries, at the cost of further reducing their lifespan.
 
-Permanent sentries can also be created by using the wrench on one of three blocks placed on top of an Iron Bars block. Use a dispenser to create a basic sentry, a lightning rod to create an electro coil, or a redstone block to create a redstone laser array.
+Permanent sentries can also be created by using the wrench on one of three blocks placed on top of an Iron Bars block. Use a dispenser to create a basic sentry, a lightning rod to create an electro coil, or a redstone block to create a redstone laser array. By holding an ingredient (such as cobblestone, a diamond, or even a netherite ingot,) in your other hand, you can upgrade the sentry's max health and damage.
 
 ![Sentries!](https://cdn.modrinth.com/data/HwSC3CR4/images/29da2e5312a1be1b0ce7213ddf2ad33bc22c56d6.png)
 
