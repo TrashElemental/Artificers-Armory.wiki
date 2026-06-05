@@ -3,6 +3,18 @@ This mod introduces several new magical weapons and tools designed for mage or s
 
 **This mod is currently incomplete, and considered to be in beta. The full version of this mod will have at least 10 unique weapons. Please feel free to leave feedback or suggestions in the issues page, on the comments of the CurseForge page, or in [my discord](https://discord.gg/ehTCanCgXa).**
 
+
+## Tuning Fork
+![The recipe pattern for the tuning fork.](https://cdn.modrinth.com/data/HwSC3CR4/images/b7200112b316a827f585436e7cc08edc0850a640.png)
+
+A resonating tuning fork that can be used as a melee or area of effect weapon that can create shockwaves of sound when it strikes foes. Its primary use, however, is to apply a temporary enchantment to your other gear called 'Resonance'. Resonant armors will have increased damage negation, resonant tools can break extra blocks, resonant weapons will cause delayed shockwaves when they strike foes, and resonant bows and crossbows can fire a second shot after a short delay. The tuning fork can be further enchanted to increase the frequency, power, or effectiveness of your shockwaves and the resonance enchantment.
+
+### Unique Enchantments
+* **Harmonize:** Boosts the effectiveness of the resonance enchantment, causing your strikes to deal a portion of damage to enemies of the same type, applying weakness to enemies when you block with a shield, and further boosting the vein-mining potential of tools.
+* **Distortion:** Causes offensive shockwaves to pull enemies in, and defensive shockwaves to push enemies away.
+* **Frequency:** Shockwaves have a 50% chance to recur after their initial burst, and a further 25% chance to happen a third time.
+* **Amplitude:** Increases the delay between strikes and shockwaves, but increases their power and range.
+
 ## Wrench
 ![The recipe pattern for the wrench.](https://cdn.modrinth.com/data/HwSC3CR4/images/1962c54cbf91dac92fc2d65754323751c497a592.png)
 
