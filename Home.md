@@ -1,8 +1,15 @@
 # Artificer's Armory
 This mod introduces several new magical weapons and tools designed for mage or spellcaster playstyles while attempting to be somewhat vanilla friendly. This mod is also meant to be complimentary to the [Iron's Spells](https://iron.wiki/) and [Better Combat](https://www.curseforge.com/minecraft/mc-mods/better-combat-by-daedelus) mods, but can be used without them. Each weapon has its own unique playstyle and abilities, and is designed to be easy to pick up and understand, and rewarding to master, with a plethora of unique enchantments that affect how they function.
 
-**This mod is currently incomplete, and considered to be in beta. The full version of this mod will have at least 10 unique weapons. Please feel free to leave feedback or suggestions in the issues page, on the comments of the CurseForge page, or in [my discord](https://discord.gg/ehTCanCgXa).**
 
+## Broomstick
+![The recipe pattern for the broomstick.](https://cdn.modrinth.com/data/HwSC3CR4/images/0010b46f320d3c97335b071cdb3af4715d677b94.png)
+
+A bewitched broomstick that can be used to sweep away enemies with blasts of wind, or used mid-air to begin flying. Broomsticks can travel quickly and freely through the air, but they only have a limited amount of flight time before they will run out of magical energy, and start slowly drifting to the ground. By further enchanting the broomstick, you can increase its flight speed and use it to ram enemies, or you can improve the potency of your wind blasts.
+
+### Unique Enchantments
+* **Gale Force:** Improves the flight speed of the broomstick, and allows you to deal contact damage and knockback to enemies while flying.
+* **Boomstick:** Improves the potency of air blasts, allowing them to knock enemies further away and deal more damage.
 
 ## Tuning Fork
 ![The recipe pattern for the tuning fork.](https://cdn.modrinth.com/data/HwSC3CR4/images/b7200112b316a827f585436e7cc08edc0850a640.png)
